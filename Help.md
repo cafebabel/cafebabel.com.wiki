@@ -4,5 +4,5 @@ Problème sur mac Yosemite 10.10.5 lors de l'installation du projet en local.
 - erreur lors de l'installation de pip et des dépendances : 
 ```Command "python setup.py egg_info" failed with error code 1 in /private/var/folders/89/6slp2j0s1ll1ks39636qvnyh0000gn/T/pip-build-abdkn71h/flask-mongoengine/```
 
-solution : `install certifi`
+solution : `pip3 install certifi`
 
