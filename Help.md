@@ -6,3 +6,4 @@ Problème sur mac Yosemite 10.10.5 lors de l'installation du projet en local.
 
 solution : `pip3 install certifi`
 
+https://stackoverflow.com/questions/42509902/ssl-certificate-verify-failed-using-pip-to-install-packages/42512180#42512180
