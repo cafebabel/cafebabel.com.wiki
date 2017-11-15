@@ -40,4 +40,13 @@
 	- des updates seront faite durant le mois d’aout
 	- principes d’interaction à définir
 
+## Questions intégration
+	- gestion du pitch document, animation js, scroll ?
+	- animation de transition loading page ? format ? techno ?
+	- 
+
+## Questions référencement naturel
+	- url slugifiée suivies d'un id ?
+	- modification du chapô ( changement de la `<meta-description>`)
+
 	
