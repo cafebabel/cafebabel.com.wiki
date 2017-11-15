@@ -42,7 +42,8 @@
 
 ## Questions intégration
 	- gestion du pitch document, animation js, scroll ?
-	- animation de transition loading page ? format ? techno ? 
+	- animation de transition loading page ? format ? techno ?
+	- animation remplir ses infos réseaux sociaux 
 
 ## Questions référencement naturel
 	- url slugifiée suivies d'un id ?
