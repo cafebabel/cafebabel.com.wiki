@@ -43,7 +43,8 @@
 ## Questions intégration
 	- gestion du pitch document, animation js, scroll ?
 	- animation de transition loading page ? format ? techno ?
-	- animation remplir ses infos réseaux sociaux 
+	- animation remplir ses infos réseaux sociaux
+	- infinite scroll _contributions_ dans _profil_ "load more"
 
 ## Questions référencement naturel
 	- url slugifiée suivies d'un id ?
