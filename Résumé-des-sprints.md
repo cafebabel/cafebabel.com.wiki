@@ -1,4 +1,4 @@
-| First Header  | Second Header |
+| SPRINT  | Second Header |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| 1      | Content Cell  |
+| 2      | Content Cell  |
