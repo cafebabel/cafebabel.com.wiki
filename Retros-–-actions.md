@@ -1,3 +1,11 @@
+
+## Actions prost-consolidation
+
+- faire une pré-démo équipe technique
+- avoir des tests de fin de story avec utilisateurs
+- mixer la démo sur mobile / desktop
+
+
 ## Actions #3
 
 -  Stephane et Johan passent 30min ~ 1h pour consolider git/Github + temps pour installer projet Python local
