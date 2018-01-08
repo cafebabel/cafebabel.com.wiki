@@ -4,11 +4,7 @@
 - mixer la démo sur mobile / desktop
 
 ### Actions complémentaires - (à discuter)
-- Se servir du pré-prod
 - 1 PR par US, 1 PR ouverte à la fois
-- reprendre les issues : 
-  - essayer de virer les anciennes US
-  - insérer les issues dans ce sprint
 - Affiner le backlog, et le plan d'itération
 
 ## Actions sprint #3
