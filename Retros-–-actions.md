@@ -1,5 +1,5 @@
 
-## Actions prost-consolidation
+## Actions post-consolidation
 
 - faire une pré-démo équipe technique
 - avoir des tests de fin de story avec utilisateurs
