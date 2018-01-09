@@ -9,7 +9,6 @@
 
 ## Pour les US
 
-- [ ] - les éditrices ont accès et ont les droits sur l'ensemble des contenus
 - [ ] - ne pas permettre les uploads de plus de 1Mo - (png, jpg, gif)
 
 ## À ajouter
