@@ -6,7 +6,6 @@
 - [ ] - alt et dimensions pour les images
 - [ ] - validation W3C
 - [ ] - Faire patienter le lecteur avec des animations pour les transitions
-- [ ] - Gérer les 404 et 500
 
 ## Pour les US
 
