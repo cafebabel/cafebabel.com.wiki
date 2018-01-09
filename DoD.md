@@ -18,14 +18,13 @@
 - [ ] - Définir les dimensions ?
 - [ ] - Définir la résolution des images ?
 - [ ] - Définir l'optimisation des images ?
-- [ ] - Définir les dimensions ?
 
 ## Supports navigateurs
 
 Octobre 2017 :
 - Chrome 60+ (50%)
 - Safari 10.1+ (25%)
-- Firefox54+ (9%, et 3% des 9% utilisent ff45)
+- Firefox 54+ (9%, et 3% des 9% utilisent ff45)
 - Samsung Internet 5.4+ (3%)
 - IE 11+ (3%) Prendre en compte du coup ?
 - Edge 15 (2%) Idem
