@@ -7,9 +7,10 @@
 - [ ] - validation W3C
 - [ ] - Faire patienter le lecteur avec des animations pour les transitions
 
-## Pour les US
+## Pour qu'une US soit terminée il faut : 
 
 - [ ] - ne pas permettre les uploads de plus de 1Mo - (png, jpg, gif)
+- [ ] - que l'US soit déployée en pré-prod
 
 ## À ajouter
 
