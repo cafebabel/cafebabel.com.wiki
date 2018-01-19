@@ -1,3 +1,8 @@
+## Actions pour le sprint#6
+
+- (Lead Johan) : Découper en tâches, merger plus tôt, rendre plus visible l'avancement
+- (Lead David) : Mieux communiquer sur les temps de collaboration/coopération possibles et attendus
+
 ## Actions pour le sprint#5
 - faire une pré-démo équipe technique
 - avoir des tests de fin de story avec utilisateurs
