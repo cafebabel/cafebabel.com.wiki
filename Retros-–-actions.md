@@ -1,6 +1,6 @@
 ## Actions pour le sprint#6
 
-- (Lead Johan) : Découper en tâches, merger plus tôt, rendre plus visible l'avancement
+- (Lead Johan) : Découper en tâches chaque PR. Chaque tâche peut être associée à une sous-PR, merger plus tôt, rendre plus visible l'avancement
 - (Lead David) : Mieux communiquer sur les temps de collaboration/coopération possibles et attendus
 
 ## Actions pour le sprint#5
