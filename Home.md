@@ -49,5 +49,8 @@
 ## Questions référencement naturel
 	- url slugifiée suivies d'un id ?
 	- modification du chapô ( changement de la `<meta-description>`)
+	- url de type _cafebabel.com/en_ plus facile à référencer que d'avoir un domaine par langue
+	- quelles sont les meta nécessaires (og: et twitter: ?)
+	- 
 
 	
