@@ -66,18 +66,6 @@ Pour la page édition :
 - comment vont s'afficher les possibles mises en exergue ? Les fameux pull quotes ?
 - comment va-t-on pouvoir intégrer une vidéo voir du code ?
 
-Pour la home page :
-- Je préfère aussi les logos des RS à la place de "Follow"
-- Pas dan de la typo d'ailleurs surtout quand c'est en italique (cd Editor's pick)
-- Je n'aime pas trop voir les tags et la typo de la section ainsi que le surlignage est pas top
-- la photo de Une est très bien
-- faire apparaître les sections direct est une super idée
-- j'aime le choix des trucs colorés mais ça me paraît un peu random (sauf pour Raw)
-- J'aime les pictos de Raw et Creative, moins ceux de Experience et de Impact (la bombe ne correspond pas à la philo de la rubrique selon moi)
-- J'aime l'espace série, également une super idée
- - Mais j'ai encore un pb de typo sur les titres
-- J'aime pas trop le bas du site, ce bleu est un peu trop corporate à mon coup
-- À l'occasion, je vous mettrais un petit coup de polish'
 
 ## ++
 Vero et Matt ont dû me demandé pourquoi ça ne marchait pas les liens. Ils avaient des espaces entre `(blabla)` et `[http://..]`
