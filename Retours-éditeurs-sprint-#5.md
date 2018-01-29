@@ -65,6 +65,7 @@ Pour la page édition :
 - d'accord sur le H1, qui doit être plus clair et pas de la même taille que le titre
 - comment vont s'afficher les possibles mises en exergue ? Les fameux pull quotes ?
 - comment va-t-on pouvoir intégrer une vidéo voir du code ?
+
 Pour la home page :
 - Je préfère aussi les logos des RS à la place de "Follow"
 - Pas dan de la typo d'ailleurs surtout quand c'est en italique (cd Editor's pick)
