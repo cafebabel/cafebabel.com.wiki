@@ -1,8 +1,8 @@
 ## Lara
 - login = cool 
 - tomber sur profile quand on login, j’aime pas trop
-- je voyais pas la photo quand je l’ai uploader 
-- les espaces dans le titre sont trop ecartes 
+- je voyais pas la photo quand je l’ai uploadé 
+- les espaces dans le titre sont trop écartés 
 - le mot “summary” j’aime pas trop
 - je mettrais les tags a la fin 
 - texte dans le body a l’air bold deja (je suis pas trop trop fan de la police) 
@@ -17,7 +17,11 @@
 mais apart ca c’est TOPPIE!
 
 ## Julia
-Alors, je suis d'accord avec tout ce que @lara disait. Quelques précisions: J'aime pas que la box "photo" ("Click here to add...") vibre (c'est irritant). Le "summary" doit être le "Teaser". Et j'ai pas vraiment compris comment mettre des titres, des photos etc. dans le texte - ce que j'aime dans le système actuel, c'est d'avoir une sorte de box avec toutes les formations au-dessus du texte...
+Tout d'accord avec les points de Lara
++
+- j'aime pas la box "photo" ("Click here to add...") vibre : c'est irritant
+- le "summary" doit être "teaser"
+- comprend pas commentre formater le texte, voudrait avoir une toolbar. Sinon trop de perte de temps
 
 ## Katha
 - je trouve bizarre que le mot 'titre' ne disparaît pas quand tu insères ton titre (il reste en haut en petit) - pareil pour le reste (summary, body...)
@@ -29,21 +33,26 @@ Alors, je suis d'accord avec tout ce que @lara disait. Quelques précisions: J'a
 (c'est bizarre de devoir scroller jusqu'en bas à nouveau pour pouvoir rééditer un article)
 - le mot 'follow' pour les réseaux sociaux n'est pas assez clair selon moi, (tu le sais) je suis pour les pictos direct sur le site
 - les dimensions de la photo principale restent les mêmes - est-ce voulu? Là p.ex. ma photo prend toute la page et on ne voit même pas un début de texte, c'est moche aussi dans la liste d'article si les photos headers n'ont pas tous la même taille
-- quand je reviens dans le texte pour refaire une édition, sur la photo il y a deux phrases écrite une au dessus de l'autre = du coup ce n'est pas lisible (delete image et ?)
+- quand je reviens dans le texte pour refaire une édition, sur la photo il y a deux phrases écrite une au dessus de l'autre = du coup ce n'est pas lisible (delete image et ?) => fixed
 - les tags sont tous listés à la fin du texte (mais ont la même typo que le reste du texte et ne sont pas cliquable, je trouve que ça crée la confusion)
 
 ## Safouane
-Feedback Saf: Désolé je n’avais pas cliqué sur le bouton envoyer. Alors, difficile de rajouter quelque chose. Sur la forme j’aime beaucoup je trouve ça plutôt joli franchement. Quelques remarque: même chose que pour Lara en ce qui concerne les tags ( les mettre à la fin serait mieux je pense) ainsi que le mot summary  en tant que lecture ça me fait penser à sommaire, ce qui n’est vraiment le cas. En ce qui concerne le body, je pense  qu’on pourrait réduire de moitié l’espace, histoire d’avoir le totu en une seule page ( je ne sais pas si c’est possible). Et une denrière chose: que faire pour les légendes, les écrire comme si elles font partie du texte? Voila ce qui selon est moi est à réfléchir encore, totu le reste me sied. Un grand bravo
+- Difficile de rajouter quelque chose.
+- Sur la forme j’aime beaucoup je trouve ça plutôt joli franchement.
+- Même chose que pour Lara en ce qui concerne les tags ( les mettre à la fin serait mieux je pense) ainsi que le mot summary  en tant que lecture ça me fait penser à sommaire, ce qui n’est vraiment le cas.
+- En ce qui concerne le body, je pense  qu’on pourrait réduire de moitié l’espace, histoire d’avoir le tout en une seule page ( je ne sais pas si c’est possible).
+- Et une denrière chose: que faire pour les légendes, les écrire comme si elles font partie du texte?
+Voila ce qui selon est moi est à réfléchir encore, totu le reste me sied. Un grand bravo
 
 ## Vero
--login ok
--photo coverture: il faut pouvoir voir l'aperçu
--titre: la box autour est un peu trop grande à mon avis
--chapeau trop loin
--5 versions: comme Katha a dit, on pense que existent déjà les trad avec les 5 boutons
--un peu compliqué apprendre la langue HTML pour tous
--j'aime bien le corp du texte (ça semble à un beau longform!)
--je comprends pas si les tag à la fin regroupe une série des articles
+- login ok
+- photo coverture: il faut pouvoir voir l'aperçu
+- titre: la box autour est un peu trop grande à mon avis
+- chapeau trop loin
+- 5 versions: comme Katha a dit, on pense que existent déjà les trad avec les 5 boutons
+- un peu compliqué apprendre la langue HTML pour tous => elle veut dire markdown je pense
+- j'aime bien le corp du texte (ça semble à un beau longform!)
+- je comprends pas si les tag à la fin regroupent une série des articles
 
 ## ++
 Vero et Matt ont dû me demandé pourquoi ça ne marchait pas les liens. Ils avaient des espaces entre `(blabla)` et `[http://..]`
