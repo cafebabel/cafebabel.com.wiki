@@ -66,6 +66,24 @@ Pour la page édition :
 - comment vont s'afficher les possibles mises en exergue ? Les fameux pull quotes ?
 - comment va-t-on pouvoir intégrer une vidéo voir du code ?
 
+## Isaure
+-    Responsive est très bien, pratique pour travailler avec deux fenêtres ouvertes
+-    D’accord que ce n’est pas très clair « summary »
+-    Pour les tags, plus logique en fin d’article effectivement, à part si on veut que tous les « réglages » soient en haut, ce qui se défend aussi
+-    J’aime bien le fait que l’on puisse mettre en page manuellement son texte, mais la notice pourrait être au-dessus, et non en dessous.
+-    D’accord que la typo corps de texte est déjà trop « bold »
+-    Pareil, je trouve que le fait que les fenêtres ne s’agrandissent pas et qu’on ne puisse pas voir tout son texte en même temps c’est dommage
+-    J’ai essayé d’insérer une vidéo youtube et elle apparaît sur la gauche, c’est un peu bizarre
+-    J’ai testé l’insertion d’infographies avec les codes html et j’aime bien le rendu
+-    J’aime beaucoup le format des liens, surlignés
+-    Je trouve ça un peu bizarre les hashtags à la fin des articles, on ne les distingue pas vraiment et on ne peut pas cliquer dessus non plus
+-    J’aime bien l’interface de traduction, très intuitive
+-    Quand je suis en zoom 100% sur mon ordinateur, je trouve ça dommage de ne pas pouvoir voir directement le titre quand je suis « tout en haut », mais seulement la photo de couverture
+-    D’accord trop de choses entre le titre et le corps du texte
+-    On ne peut pas changer la date de l’article ?
+-    Quand on essaye de mettre une photo en couverture et que ça ne fonctionne pas, on ne sait pas pourquoi car pas de message d’erreur et pour l’instant on n’a comme indication que la taille du fichier et pas ses dimensions. Et on ne sait pas quand on a réussi à en mettre une non plus.
+-    J’aime bien voir le temps de lecture
+
 
 ## ++
 Vero et Matt ont dû me demandé pourquoi ça ne marchait pas les liens. Ils avaient des espaces entre `(blabla)` et `[http://..]`
