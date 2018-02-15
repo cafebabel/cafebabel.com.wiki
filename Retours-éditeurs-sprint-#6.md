@@ -43,3 +43,9 @@
 - Je ne peux pas supprimer mon draft
 - Je vois tous les drafts dans ‘view existing drafts’ 
 - Quand j’appuye sur “translate an article” la page ne charge pas et j’ai une erreur 502 bad gateway
+
+### Safouane
+
+- Il y a une page 504 Time out qui s’affiche quand je publie un papier (en brouillon)
+- Les articles suivent l’inverse de la chronologie
+- Il n’y a pas les nouveaux noms de rubrique quand je veux écrire un article
