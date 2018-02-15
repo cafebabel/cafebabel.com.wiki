@@ -49,7 +49,7 @@
 - Les articles suivent l’inverse de la chronologie
 - Il n’y a pas les nouveaux noms de rubrique quand je veux écrire un article
 
-##Isaure
+## Isaure
 
 - Dans la liste de mes contributions, les traductions de mes articles (par d'autres contributeurs) apparaissent aussi
 - Quand je veux entrer mon profil twitter, on me demande l’url, c’est dommage qu’on puisse pas entrer notre @
