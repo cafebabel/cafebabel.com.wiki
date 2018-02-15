@@ -1,4 +1,4 @@
-### Ana
+## Ana
 
 - Dans mon profil, je trouve beaucoup d'espace blanc dans la gauche. En dessous de mon prènom.
 - Je trouve un article dont je n'ai pas écrit moi.
@@ -13,7 +13,7 @@
 - Si je clique sur ma photo de profil et mon prénom, on va nulle part. Peut-être un lien vers notre profil à nouveau?
 - Je ne trouve pas ou choisir la catégorie/section de l'article.
 
-### Lara
+## Lara
 
 - Quand j’essaie d’appuyer sur ‘profile’ j’ai une erreur ‘not found’
 - Si mon nom fini avec un “s”, c’est chiant d’avoir un ’s en anglais (Lara Bullens’s profile); je mettrais plutôt le nom de la personne tout simplement
@@ -44,7 +44,7 @@
 - Je vois tous les drafts dans ‘view existing drafts’ 
 - Quand j’appuye sur “translate an article” la page ne charge pas et j’ai une erreur 502 bad gateway
 
-### Safouane
+## Safouane
 
 - Il y a une page 504 Time out qui s’affiche quand je publie un papier (en brouillon)
 - Les articles suivent l’inverse de la chronologie
