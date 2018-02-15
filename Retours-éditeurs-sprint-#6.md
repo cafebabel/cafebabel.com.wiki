@@ -48,3 +48,19 @@
 
 - Les articles suivent l’inverse de la chronologie
 - Il n’y a pas les nouveaux noms de rubrique quand je veux écrire un article
+
+##Isaure
+
+- Dans la liste de mes contributions, les traductions de mes articles (par d'autres contributeurs) apparaissent aussi
+- Quand je veux entrer mon profil twitter, on me demande l’url, c’est dommage qu’on puisse pas entrer notre @
+- Dans la page « profile » la photo est en format ovale, ce qui ne correspond pas aux formats « classiques » pour lesquels sont pensées les photos de profil en général
+- Dans les articles « who cares », il n’y a pas la vidéo dans l’article, d’ailleurs aucune vidéo n’apparaît
+- En bas de l’article, j’ai deviné que « twitter » et « facebook » permettaient de partager, mais ce n’est pas intuitif, on pourrait peut-être ajouter un « partager » quelque part ?
+-Sinon je trouve ça dommage que ça arrive seulement à la fin de l’article, parce que tout le monde ne lit pas les articles en entier avant de les partager.
+- Quand j’arrive sur la version traduite d’un article, on voit "translated from" on la mention n'est en face d'aucun langage, alors on ne sait pas la langue originale
+- Je n’arrive pas à cliquer sur les profils des auteurs dans les articles
+- Le #Bruxelles fonctionne bien, il n’y a pas le tout dernier article par contre
+- Effectivement, ce serait mieux d’avoir les derniers articles en premier
+- Dans l’article Ni vue ni connue, il y a du code qui apparaît en fin d’article et le « review this article in : » a un pb aussi je pense
+- Je trouve que le traducteur est très peu visible en fin d’article et pareil on ne peut pas cliquer sur son profil
+- Quand je clique sur « translate an article » ça me met 502 Bad Gateway
