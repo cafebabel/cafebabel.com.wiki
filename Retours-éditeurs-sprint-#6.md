@@ -1,15 +1,46 @@
 ### Ana
 
 - Dans mon profil, je trouve beaucoup d'espace blanc dans la gauche. En dessous de mon prènom.
--Je trouve un article dont je n'ai pas écrit moi.
--Dans la page principal de mon profil, je vois les photos de chaque article et leur titres, mais pas les 3 lignes d'introduction du texte (le summary).
--J'ai un probleme car je vois tous mes contributions et tous les traductions de mes articles ensemble. (Instead of finding just what I wrote in Spanish, I also see the translations of this articles in the same list).
--Je ne trouve pas les articles que j'ai traduit.
+- Je trouve un article dont je n'ai pas écrit moi.
+- Dans la page principal de mon profil, je vois les photos de chaque article et leur titres, mais pas les 3 lignes d'introduction du texte (le summary).
+- J'ai un probleme car je vois tous mes contributions et tous les traductions de mes articles ensemble. (Instead of finding just what I wrote in Spanish, I also see the translations of this articles in the same list).
+- Je ne trouve pas les articles que j'ai traduit.
 
 À l'interieur des articles:
--Je ne vois pas l'auteur de la photo (celle du cover et celle de l'interieur).
--J'ai vu que le nom du traducteur apparaît à la fin de chaque lecture mais pourquoi pas ne le faire apparaitre au début à coté de l'auteur avec sa petite photo aussi?
--Je ne trouve pas necessaire de mettre le reading time.
--Si je clic sur ma photo profile et mon prènom, on va nulle part. Peût être un lien vers notre profil à nouveau?
--Je pense que si on utilise le couleur vert, il faut changer alors le rouge dans l'image corporative de Cafébabel.
--Je ne trouve pas ou choisir la categorie/section de l'article.
+- Je ne vois pas l'auteur de la photo (celle du cover et celle de l'interieur).
+- J'ai vu que le nom du traducteur apparaît à la fin de chaque lecture mais pourquoi pas ne le faire apparaitre au début à coté de l'auteur avec sa petite photo aussi?
+- Je ne trouve pas necessaire de mettre le reading time.
+- Si je clic sur ma photo profile et mon prènom, on va nulle part. Peût être un lien vers notre profil à nouveau?
+- Je pense que si on utilise le couleur vert, il faut changer alors le rouge dans l'image corporative de Cafébabel.
+- Je ne trouve pas ou choisir la categorie/section de l'article.
+
+### Lara
+
+- Quand j’essaie d’appuyer sur ‘profile’ j’ai une erreur ‘not found’
+- Si mon nom fini avec un “s”, c’est chiant d’avoir un ’s en anglais (Lara Bullens’s profile); je mettrais plutôt le nom de la personne tout simplement
+- Les logos de reseaux sociaux sont cool, j’aime! Pt etre on peut le mettre en vert quand on passe la souris au dessus
+- Je trouve la forme de la photo de profil un peu ugly hehe
+- Je trouve que c’est pas necessaire d’avoir un “About” au dessus de la photo
+- Dans la liste de mes articles, il y a toujours les contributions des autres que moi j’ai cree mais dont je ne suis pas auteur
+- Je vois des articles dans d’autres langues quand je scroll. Par exemple, mon article sur le croque-mort a Calais, je le vois en Italian aussi “Morire nella Giungla di Calais” 
+- Je ne vois pas mes traductions, est-ce que ca serait pas une bonne idee d’ajouter des trads que les gens ont fait? 
+- Pour ajouter mes reseaux sociaux sous ma photo, je ne peux pas ajouter LinkedIn
+- “Suggest an article” ne m’attire pas. Je mettrais: “Submit” tout court ou “Pitch an idea”
+- “Contribute” ne m’attire pas non plus. Je mettrais: “Pitch your idea to Cafébabel”
+- “Wanna be part of the Cafébabel project? That’s the right place” non --> “Want to submit your idea to Cafébabel? Go wild/You can do that here/Then submit your pitch below” (Je mettrais ça en 2 ligne, pas une)
+- “Contact” non --> “Email” ou “Contact information” 
+- L’exemple de digital nomads in Lisbon est trop vague pour moi. Je mettrais: “Digital nomads are taking over Lisbon” ou meme un autre exemple
+- Au lieu de “pitch your story” je mettrais “describe/explain your idea” et encore une fois l’exemple est pas assez claire
+- Quand j’ajoute ma description, je ne vois pas tout ce que j’ai ecris (ca reste dans une ligne)
+- Si j’ai envie de pitcher un texte avec des photos, je ne peux pas selectionner les deux: c’est que texte, photo ou video
+- Quand je choisi “send your proposal by email”, j’ai besoin de re-ecrire tout ce que je viens d’ecrire dans le pitch :disappointed:
+- Quand je recoit le pitch, je ne vois pas ce que la personne a ecris dans “pitch your story” 
+- Quand j’ecris un article, il n y a pas les nouvelles rubriques dans le menu drop-down, c’est tjrs les vielles 
+- La liste des contributeurs en drop-down menu c’est pas coooool
+- Je ne vois pas les tags que j’ai ajoute
+- J’aimerais ajouter plusieurs tags en les separant pas un comma (,) mais c’est pas possible
+- Le H1 est tjrs tres grand, comme le titre 
+- Je pense que c’est pas necessaire d’avoir le reading time et d’ecrire “In category” avant la rubrique 
+- Je ne peux pas supprimer mon draft
+- Je vois tous les drafts dans ‘view existing drafts’ 
+- Quand j’appuye sur “translate an article” la page ne charge pas et j’ai une erreur 502 bad gateway
