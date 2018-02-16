@@ -64,3 +64,13 @@
 - Dans l’article Ni vue ni connue, il y a du code qui apparaît en fin d’article et le « review this article in : » a un pb aussi je pense
 - Je trouve que le traducteur est très peu visible en fin d’article et pareil on ne peut pas cliquer sur son profil
 - Quand je clique sur « translate an article » ça me met 502 Bad Gateway
+
+## Katha
+- Je fais chier, je le sais, mais je n’arrive pas à bien lire les éléments en vert clair
+- Ah, je suis contente, je trouve ça bcp plus clair avec les pictos des réseaux sociaux (en haut à droite) – mais ils ne sont pas encore cliquables
+- Très bizarre, la sélection d’articles importés, aucun écrit par moi et très anciens quand-même
+- Il n y a pas les photos pour les articles qui ont été importé dans mon profile
+- Quand je renseigne les infos sur mon profil, je ne trouve pas très naturel qu’en copiant mon account Twitter ou Facebook, je ne sais pas si ça a été pris en compte ou pas
+- Le M dans les pictos pour renseigner son profile, c’est medium ? C’était pas immédiat… par contre, j’aimerais ajouter LinkedIn (plus important selon moi) – I would take away Medium, Pinterest and flickr 
+- Le pitch doc marche, cool ! (le petit message perso de l’éditeur à la fin du processus, on ne le fait plus ?)
+– le pitch en deux étapes, on ne le fait plus ?
