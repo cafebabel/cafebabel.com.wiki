@@ -1,6 +1,6 @@
 ## Actions pour le sprint#7
 
-* (Lead Stéphane/David) : Changer les rôles PO et Scrum master
+* (Lead Stéphane/David) : Changer les rôles Product Owner et Scrum Master
 
 ### Actions complémentaires/optionnelles
 
