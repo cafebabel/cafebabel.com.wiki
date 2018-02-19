@@ -4,7 +4,7 @@
 
 ### Actions complémentaires/optionnelles
 
-* (Lead Stéphane) : Communiquer davantage avec les parties prenantes autour de la préprod au quotidien et de la démo en particulier
+* (Lead Stéphane) : Communiquer davantage avec les parties prenantes autour de la préprod au quotidien
 * (Lead David) : Communiquer avec les parties prenantes sur la démo (Slack, courriel, etc)
 * (Tous : 15 min) : S’aligner sur l’objectif de la preprod (MVP vs. maquette interactive)
 
