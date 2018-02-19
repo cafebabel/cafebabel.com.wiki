@@ -1,12 +1,13 @@
 ## Actions pour le sprint#7
 
 * (Lead Stéphane/David) : Changer les rôles Product Owner et Scrum Master
+* (Lead Stéphane) : Communiquer davantage avec les parties prenantes autour de la préprod au quotidien
+* (Lead David) : Communiquer avec les parties prenantes sur la démo (Slack, courriel, etc)
 
 ### Actions complémentaires/optionnelles
 
-* (Lead Stéphane) : Communiquer davantage avec les parties prenantes autour de la préprod au quotidien
-* (Lead David) : Communiquer avec les parties prenantes sur la démo (Slack, courriel, etc)
 * (Tous : 15 min) : S’aligner sur l’objectif de la preprod (MVP vs. maquette interactive)
+* (Lead Vincent) : Soumettre de petites PR pour pouvoir merger rapidement
 
 
 ## Actions pour le sprint#6
