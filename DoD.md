@@ -9,7 +9,6 @@
 
 ## Pour qu'une US soit terminée il faut : 
 
-- [ ] - ne pas permettre les uploads de plus de 1Mo - (png, jpg, gif)
 - [ ] - que l'US soit déployée en pré-prod
 
 ## À ajouter
@@ -24,8 +23,6 @@ Octobre 2017 :
 - Chrome 60+ (50%)
 - Safari 10.1+ (25%)
 - Firefox 54+ (9%, et 3% des 9% utilisent ff45)
-- Samsung Internet 5.4+ (3%)
-- IE 11+ (3%) Prendre en compte du coup ?
 - Edge 15 (2%) Idem
 
 [Voir les screenshots de détails](https://github.com/scopyleft/backlog/issues/24)
