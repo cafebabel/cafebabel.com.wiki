@@ -8,7 +8,7 @@
 - texte dans le body a l’air bold deja (je suis pas trop trop fan de la police) 
 - ca serait cool d’avoir le formatting qui flotte a cote du body en mode edition
 - il y a trop de texte avant de lire le chapo
-- quand je reviens sur mon profil, les articles les plus recent sont en bas et pas en haut
+- ~~quand je reviens sur mon profil, les articles les plus recent sont en bas et pas en haut~~
 - sur mode ‘profile’, les petits carres en dessous des icones (twitter) restent la 
 - H1/H2/H3 c’est trop vague, j’ai pas trop compris :slightly_smiling_face:
 - H1 c’est trop comme le titre, trop grand 
