@@ -18,8 +18,6 @@
 - [ ] - Définir l'optimisation des images ?
 
 ## Supports navigateurs
-
-Octobre 2017 :
 - Chrome 60+ (50%)
 - Safari 10.1+ (25%)
 - Firefox 54+ (9%, et 3% des 9% utilisent ff45)
