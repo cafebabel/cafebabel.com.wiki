@@ -13,7 +13,7 @@ ssh preprod@preprod.cafebabel.fr
 rsync -az prod@91.194.60.65:~/cafebabel/users.json .
 ```
 
-## Articles (20 minutes)
+## Articles (30 minutes)
 
 ```
 ssh prod@91.194.60.65
@@ -30,11 +30,11 @@ rsync -az prod@91.194.60.65:~/tmp/articles35000.json .
 rsync -az prod@91.194.60.65:~/tmp/articles35000-70000.json .
 ```
 
-## Loading users and articles (about 40 minutes)
+## Loading users and articles (about 45 minutes)
 
 ```
 ssh preprod@preprod.cafebabel.fr
 cd ~/cafebabel.com && source ./venv/bin/activate
 FLASK_APP=preprod flask initdb
-FLASK_APP=preprod flask load_migrations --users-filepath=../users.json --articles-filepath=../articles40000.json --articles-filepath2=../articles40000-70000.json
+FLASK_APP=preprod flask load_migrations --users-filepath=../users.json --articles-filepath=../articles35000.json --articles-filepath2=../articles35000-70000.json
 ```
