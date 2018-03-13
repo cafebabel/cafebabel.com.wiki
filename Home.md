@@ -76,4 +76,7 @@
 
 ### I
 	- https://www.instagram.com/inside.cafebabel/
+
+### L
+	- https://www.linkedin.com/company/cafebabel-com/
 	
