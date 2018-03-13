@@ -56,24 +56,24 @@
 ## Social netwoks
 
 ### FB
-en: https://www.facebook.com/cafebabelmagazine/
-fr: https://www.facebook.com/cafebabelfrance/
-de: https://www.facebook.com/cafebabelDeutsch/
-it: https://www.facebook.com/CafebabelItalia/
-es: https://www.facebook.com/cafebabelenespanol/
-pl: https://www.facebook.com/cafebabelpolski/
+	- en: https://www.facebook.com/cafebabelmagazine/
+	- fr: https://www.facebook.com/cafebabelfrance/
+	- de: https://www.facebook.com/cafebabelDeutsch/
+	- it: https://www.facebook.com/CafebabelItalia/
+	- es: https://www.facebook.com/cafebabelenespanol/
+	- pl: https://www.facebook.com/cafebabelpolski/
 
 ### T
-en: https://twitter.com/cafebabel_ENG
-fr: https://twitter.com/cafebabel_FR
-de: https://twitter.com/cafebabel_DE
-it: https://twitter.com/cafebabel_IT
-es: https://twitter.com/cafebabel_ES
-pl: https://twitter.com/cafebabel_POL
+	- en: https://twitter.com/cafebabel_ENG
+	- fr: https://twitter.com/cafebabel_FR
+	- de: https://twitter.com/cafebabel_DE
+	- it: https://twitter.com/cafebabel_IT
+	- es: https://twitter.com/cafebabel_ES
+	- pl: https://twitter.com/cafebabel_POL
 
 ### Y
-https://www.youtube.com/channel/UCKanXxqYDt3vmz89Ig6RqBg
+	- https://www.youtube.com/channel/UCKanXxqYDt3vmz89Ig6RqBg
 
 ### I
-https://www.instagram.com/inside.cafebabel/
+	- https://www.instagram.com/inside.cafebabel/
 	
