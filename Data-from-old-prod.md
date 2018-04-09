@@ -36,6 +36,5 @@ rsync -az prod@91.194.60.65:~/tmp/articles35000-70000.json .
 ssh preprod@preprod.cafebabel.fr
 cd ~/cafebabel.com && source ./venv/bin/activate
 FLASK_APP=preprod flask initdb
-FLASK_APP=preprod flask load_fixtures
 FLASK_APP=preprod flask load_migrations --users-filepath=../users.json --articles-filepath=../articles35000.json --articles-filepath2=../articles35000-70000.json
 ```
