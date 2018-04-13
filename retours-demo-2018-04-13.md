@@ -15,4 +15,20 @@
 - S’inscrire à la newsletter : cliquer sur le lien, ajouter une adresse johangiraud@hotmail.fr, constater qu’on reçoit le mail
 
 
-## Retours :
+## Retours
+
+* les articles pour un tag peuvent-ils ne pas être en anté-chronologique ? => pour l’instant non
+* pas besoin d’enlever les anciens tags lorsqu’on écrase avec un nouvel article tagué ? => non mais ça serait mieux pour la cohérence
+* les vidéos sont carrées et des fois c’est pertinent ! => malheureusement c’est le cas pour toutes les vidéos pour l’instant, ça doit être travaillé
+* les traductions peuvent toujours être créées à partir d’un article qui n’est pas l’original => incompréhension du problème et donc de la solution proposée ? attention à la source depuis laquelle on traduit, ça prête encore à confusion
+* le contenu à traduire ne s’affiche pas lorsqu’on arrive sur le formulaire de tradution ? => la personne va probablement copier/coller depuis la page qui comporte le lien vers le formulaire
+* quel est le comportement d’un traducteur ? depuis quelle source ? => doit être redéfini
+* je trouve ça vraiment cool 😎
+* devoir effacer les tags manuellement semble fastidieux, est-ce qu’il y a un autre moyen ? => oui mais il faut qu’on s’aligne dans l’équipe… 🤔
+* je trouve ça très beau 💅
+* je suis très content du résultat, il peut être mis en prod !
+* est-ce qu’il reste des problèmes de sécu ? => pas d’anti-spam, pas d’uptime robot, validation des formulaires encore laxiste (pour le monitoring serveur c’est côté Octopuce)
+* page network, est-ce qu’il est possible de filtrer par type de contenu ? => c’est plutôt long à faire
+* hiérarchisation des tags, est-ce qu’il est possible de différencier les tags sections dans le rendu ? => oui avec un picto… qui ne se voit pas de loin 🙈
+* est-ce que les tags `latest*` vont s’afficher sur les articles ? => ça pourrait être enlevé
+* mobile et newsletter : avec le clavier ça rend le champ invisible
