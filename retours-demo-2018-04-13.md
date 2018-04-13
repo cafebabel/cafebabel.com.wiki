@@ -32,3 +32,8 @@
 * hiérarchisation des tags, est-ce qu’il est possible de différencier les tags sections dans le rendu ? => oui avec un picto… qui ne se voit pas de loin 🙈
 * est-ce que les tags `latest*` vont s’afficher sur les articles ? => ça pourrait être enlevé
 * mobile et newsletter : avec le clavier ça rend le champ invisible
+* est-ce que l’on pourrait en savoir un peu plus sur le référencement ? => prendre quelqu’un pour auditer
+* vous devriez faire des tests utilisateurs => le site n’était pas assez fonctionnel pour le faire tester par des utilisateurs
+* peu d’implication des éditeurs dans ce sprint => peu de choses à dire car il y avait déjà beaucoup d’issues déclarées et corrigées
+* au moment de la sortie : avoir une attention particulière sur l’éditorialisation => on a 15 jours
+* et les pages statiques ? => semaine prochaine par Johan
