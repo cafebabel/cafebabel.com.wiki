@@ -1,3 +1,4 @@
+## Demo
 - Homepage : Menu + menu profile / editor’s pick / rubriques / Latest1 / Tag Meet My Hood / Latest 2 / Network / Latest 3 / Voglio Mangiare Così
 - créer un article et montrer qu’on peut le mettre en editor’s pick manuellement
 
